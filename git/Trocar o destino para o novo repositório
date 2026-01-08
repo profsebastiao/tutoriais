@@ -1,0 +1,29 @@
+Abra o Terminal do VS Code e rode estes comandos na ordem:
+
+Trocar o destino para o novo repositório
+
+# Remove o link antigo (devbr) para não confundir
+git remote remove origin
+
+# Adiciona o link do NOVO repositório
+git remote add origin https://github.com/profsebastiao/blog-do-sebastiao.git
+
+# Garante que a branch principal se chama 'main'
+git branch -M main
+
+Salvar e Enviar o Código
+
+# Prepara todos os arquivos modificados (Header, Footer, CSS)
+git add .
+
+# Cria o pacote com a mensagem
+git commit -m "Layout Novo: Header com Dark Mode e Footer Completo"
+
+# Envia para o GitHub
+git push -u origin main
+
+💡 Dica: Se ao dar o último comando (git push) aparecer um erro em vermelho dizendo "rejected" ou "updates were rejected", é porque o repositório novo lá no site já tem algum arquivo (tipo um README) que você não tem.
+
+Se isso acontecer e você quiser forçar o seu código a subir (sobrescrevendo o que está lá), use este comando: git push -u origin main --force
+
+Pronto! Seu código estará salvo e seguro no GitHub.

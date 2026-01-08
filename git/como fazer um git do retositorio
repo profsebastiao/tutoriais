@@ -1,0 +1,42 @@
+⚠️ Muito Importante: se você estaver mexendo no projeto do Blog ou outro qualquer, antes, 
+precisamos garantir que você não misture os arquivos do Blog com esse novo repositório de Tutoriais.
+
+Siga estes passos no seu Terminal para criar a pasta nova e subir os arquivos corretamente:
+
+Passo 1: Sair da pasta do Blog e Criar a Nova pasta📂
+Se você ainda estiver na pasta mysite no terminal, vamos sair dela e criar uma "casa nova" para os tutoriais.
+
+# 1. Voltar para a pasta raiz (Sair do blog ou qualquer outro projeto)
+cd ..
+
+# 2. Criar uma pasta nova (se ainda não existir)
+mkdir tutoriais-git
+
+# 3. Entrar na pasta
+cd tutoriais-git
+
+Passo 2: Iniciar o Git e Criar um Arquivo de Teste 📝
+Agora vamos transformar essa pasta em um repositório e criar um arquivo básico para não subir vazio.
+
+# 1. Iniciar o Git
+git init
+
+# 2. Criar um arquivo README (Título do projeto)
+echo "# Meus Tutoriais de Git" > README.md
+
+# 3. Adicionar o arquivo
+git add .
+
+# 4. Salvar (Commit)
+git commit -m "Primeiro commit: Início dos tutoriais"
+
+Passo 3: Conectar ao GitHub e Subir 🚀
+Agora vamos ligar essa pasta ao link que você criou (https://github.com/profsebastiao/tutoriais.git).
+
+Pronto! Agora você os projetos separados:
+
+Blog: Na pasta mysite (conectado ao repositório blog-do-sebastiao). por exemplo..
+
+Tutoriais: Na pasta tutoriais-git (conectado ao repositório tutoriais).
+
+Sempre que quiser mexer em um, lembre-se de usar o comando cd para entrar na pasta certa!
